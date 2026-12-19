@@ -7,19 +7,17 @@
 
 [**Читати основний текст — PDF, 502 сторінка**](https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/01-noether-uk-base.pdf) ·
 [Текст із редакційними виправленнями — PDF, 508 сторінок](https://github.com/KokunoYumeto/emmy-noether-uk/releases/download/noether-uk-2026-11-15-r2/04-noether-uk-emendations.pdf) ·
-[Усі файли видання від 27 жовтня 2026 року](https://github.com/KokunoYumeto/emmy-noether-uk/releases/tag/noether-uk-2026-11-15-r2)
+[Усі файли видання](https://github.com/KokunoYumeto/emmy-noether-uk/releases/tag/noether-uk-2026-11-15-r2)
+
+[Робочий текст у LaTeX (ZIP)](working-texts/noether-uk.zip) · [Відмінності між виданнями](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
+
+У виданих PDF статті 41–43 подано зі скороченнями. Архів містить розгорнуті переклади цих статей. У статті 20 подекуди не відображається знак Γ.
 
 ## How this was made: AI's failure modes, and what we do about them
 
-Everything here was produced by AI. The translation was made in a first pass mostly by GPT-5.6 Sol (OpenAI Codex,
-reasoning effort ultra) (July and August 2026). Its formulas were then brought into line with the German text, which Claude Opus 5.5 at
-effort max compared page by page with Noether's printed originals (785 page checks, 26 October 2026), in automatic and
-hand rounds by Claude Opus 5.5 at effort max (26-27 October; 2,570 lines in the last hand round), against the known
-failures of AI translation of mathematics: renamed letters, formulas changed or dropped, statements narrowed, passages
-reworked or garbled, sentences and displays dropped, broken layout. Every change passes a release filter, and every PDF
-is checked for lines running into the margin (Claude Opus 5.5 at effort high, 15 November). No person has reviewed the
-translation. What was done in each round, the measured figures and what is still open:
-[How this was made](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them).
+The original works are by Emmy Noether and the authors named in each text. Kurt Hentzelt is the author of Paper 22, edited by Noether. B. L. van der Waerden wrote up her lectures for Paper 34. Max Deuring recorded the lectures of 1929/30. Each contribution has its own rights history.
+
+The translation and typesetting are AI-produced. The German printing is the reference for notation, formulas and footnotes. The translation has no comprehensive human review. See the [editorial account](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them) and the [paper-by-paper qualifications](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions).
 
 ## Як створено видання
 
@@ -72,4 +70,4 @@ translation. What was done in each round, the measured figures and what is still
 
 ## Права
 
-Еммі Нетер померла 1935 року, тому її праці перебувають у суспільному надбанні в Європейському Союзі та всюди, де строк охорони спливає через 70 років після смерті автора. У США її праці, вперше опубліковані 1931 року або пізніше, охороняються до спливу 95 років після публікації (праці 1931 року стають вільними 1 січня 2027 року). Тією мірою, якою видавець має права на переклад, виправлення та верстку, виконані ШІ, він передає їх у суспільне надбання за [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.uk). Лекції в записі M. Deuring, праця H. Kapferer і внесок названих співавторів цією заявою не охоплюються; права на них залишаються за їхніми авторами або спадкоємцями.
+Власні твори Нетер, видані за її життя, належать до суспільного надбання за загальним правилом ЄС. У США це стосується публікацій до 1931 року. Для пізніших публікацій строк охорони може становити 95 років і визначається окремо. Тією мірою, якою видавець має права на переклад, виправлення та верстку, виконані ШІ, він передає їх у суспільне надбання за [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.uk). Лекції в записі M. Deuring, праця H. Kapferer і внесок названих співавторів цією заявою не охоплюються; права на них залишаються за їхніми авторами або спадкоємцями.
